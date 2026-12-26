@@ -28,4 +28,8 @@
 - Why has NVDA only experienced a negative return over 10% once and positive over 20% twice?
 - Can a "good" earnings call still lead to a negative 1-day return? and why
 - Did the quarters with big gains also have big beats versus expectations?
-- which quarter typically generates the largest returns if there is a connection ? 
+- which quarter typically generates the largest returns if there is a connection ?
+- Does a big day +1 move continue or reverse?
+- Is the day +1 jump unusual compared with an ordinary day?
+
+##
